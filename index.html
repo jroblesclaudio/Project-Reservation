@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vista Dorada - Departamentos de Lujo en Costa Rica</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon"></div>
+                    <span class="logo-text">Vista Dorada</span>
+                </div>
+                <nav class="nav">
+                    <a href="#inicio" class="nav-link">Inicio</a>
+                    <a href="#departamentos" class="nav-link">Departamentos</a>
+                    <a href="#amenidades" class="nav-link">Amenidades</a>
+                    <a href="#reservas" class="nav-link">Reservas</a>
+                    <a href="#contacto" class="nav-link">Contacto</a>
+                </nav>
+                <button class="btn btn-outline">Reservar Ahora</button>
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1600&h=900&fit=crop" alt="Vista exterior de los departamentos Vista Dorada">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="badge">Costa Rica • Puntarenas</div>
+            <h1 class="hero-title">Vista Dorada</h1>
+            <p class="hero-subtitle">Departamentos de lujo frente al mar con vistas espectaculares del Pacífico costarricense</p>
+            <div class="hero-info">
+                <div class="rating">
+                    <div class="stars">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <span>4.9 • 247 reseñas</span>
+                </div>
+                <div class="location">
+                    <span class="icon">📍</span>
+                    Manuel Antonio, Costa Rica
+                </div>
+            </div>
+            <button class="btn btn-primary btn-large">Ver Disponibilidad</button>
+        </div>
+    </section>
+
+    <!-- Apartment Gallery -->
+    <section id="departamentos" class="apartments">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestros Departamentos</h2>
+                <p>Elegantes espacios diseñados para tu comodidad, cada uno con vistas únicas y amenidades premium</p>
+            </div>
+            
+            <div class="apartments-grid">
+                <!-- Studio Vista al Mar -->
+                <div class="apartment-card">
+                    <div class="apartment-image">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&h=600&fit=crop" alt="Estudio Vista al Mar">
+                        <div class="apartment-rating">
+                            <span class="star">★</span>
+                            4.8
+                        </div>
+                    </div>
+                    <div class="apartment-content">
+                        <div class="apartment-header">
+                            <div>
+                                <h3>Estudio Vista al Mar</h3>
+                                <div class="apartment-details">
+                                    <span>🛏️ 1 cama</span>
+                                    <span>🚿 1 baño</span>
+                                    <span>📏 45 m²</span>
+                                    <span>👥 hasta 2</span>
+                                </div>
+                            </div>
+                            <div class="apartment-price">
+                                <span class="price">$120</span>
+                                <span class="period">por noche</span>
+                            </div>
+                        </div>
+                        <div class="apartment-features">
+                            <span class="feature">Vista al mar</span>
+                            <span class="feature">Cocina equipada</span>
+                            <span class="feature">Balcón privado</span>
+                            <span class="feature">WiFi gratis</span>
+                        </div>
+                        <div class="apartment-actions">
+                            <button class="btn btn-outline">Ver Detalles</button>
+                            <button class="btn btn-primary">Reservar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 1 Dormitorio Vista al Mar -->
+                <div class="apartment-card">
+                    <div class="apartment-image">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&h=600&fit=crop" alt="1 Dormitorio Vista al Mar">
+                        <div class="popular-badge">Más Popular</div>
+                        <div class="apartment-rating">
+                            <span class="star">★</span>
+                            4.9
+                        </div>
+                    </div>
+                    <div class="apartment-content">
+                        <div class="apartment-header">
+                            <div>
+                                <h3>1 Dormitorio Vista al Mar</h3>
+                                <div class="apartment-details">
+                                    <span>🛏️ 1 cama</span>
+                                    <span>🚿 1 baño</span>
+                                    <span>📏 65 m²</span>
+                                    <span>👥 hasta 3</span>
+                                </div>
+                            </div>
+                            <div class="apartment-price">
+                                <span class="price">$180</span>
+                                <span class="period">por noche</span>
+                            </div>
+                        </div>
+                        <div class="apartment-features">
+                            <span class="feature">Vista panorámica</span>
+                            <span class="feature">Sala separada</span>
+                            <span class="feature">Cocina gourmet</span>
+                            <span class="feature">Terraza amplia</span>
+                        </div>
+                        <div class="apartment-actions">
+                            <button class="btn btn-outline">Ver Detalles</button>
+                            <button class="btn btn-primary">Reservar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2 Dormitorios Vista al Mar -->
+                <div class="apartment-card">
+                    <div class="apartment-image">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&h=600&fit=crop" alt="2 Dormitorios Vista al Mar">
+                        <div class="apartment-rating">
+                            <span class="star">★</span>
+                            4.9
+                        </div>
+                    </div>
+                    <div class="apartment-content">
+                        <div class="apartment-header">
+                            <div>
+                                <h3>2 Dormitorios Vista al Mar</h3>
+                                <div class="apartment-details">
+                                    <span>🛏️ 2 camas</span>
+                                    <span>🚿 2 baños</span>
+                                    <span>📏 95 m²</span>
+                                    <span>👥 hasta 5</span>
+                                </div>
+                            </div>
+                            <div class="apartment-price">
+                                <span class="price">$250</span>
+                                <span class="period">por noche</span>
+                            </div>
+                        </div>
+                        <div class="apartment-features">
+                            <span class="feature">2 baños completos</span>
+                            <span class="feature">Dormitorio principal con vista</span>
+                            <span class="feature">Cocina isla</span>
+                            <span class="feature">Terraza con jacuzzi</span>
+                        </div>
+                        <div class="apartment-actions">
+                            <button class="btn btn-outline">Ver Detalles</button>
+                            <button class="btn btn-primary">Reservar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Penthouse -->
+                <div class="apartment-card">
+                    <div class="apartment-image">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&h=600&fit=crop" alt="Penthouse Vista Panorámica">
+                        <div class="apartment-rating">
+                            <span class="star">★</span>
+                            5.0
+                        </div>
+                    </div>
+                    <div class="apartment-content">
+                        <div class="apartment-header">
+                            <div>
+                                <h3>Penthouse Vista Panorámica</h3>
+                                <div class="apartment-details">
+                                    <span>🛏️ 3 camas</span>
+                                    <span>🚿 3 baños</span>
+                                    <span>📏 140 m²</span>
+                                    <span>👥 hasta 8</span>
+                                </div>
+                            </div>
+                            <div class="apartment-price">
+                                <span class="price">$350</span>
+                                <span class="period">por noche</span>
+                            </div>
+                        </div>
+                        <div class="apartment-features">
+                            <span class="feature">Vista 360°</span>
+                            <span class="feature">Terraza en azotea</span>
+                            <span class="feature">Jacuzzi privado</span>
+                            <span class="feature">Servicio de concierge</span>
+                        </div>
+                        <div class="apartment-actions">
+                            <button class="btn btn-outline">Ver Detalles</button>
+                            <button class="btn btn-primary">Reservar Ahora</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenidades -->
+    <section id="amenidades" class="amenities">
+        <div class="container">
+            <div class="section-header">
+                <h2>Amenidades Premium</h2>
+                <p>Todo lo que necesitas para una experiencia inolvidable</p>
+            </div>
+            
+            <div class="amenities-grid">
+                <div class="amenity-card">
+                    <div class="amenity-icon">📶</div>
+                    <h3>WiFi Premium</h3>
+                    <p>Internet de alta velocidad en todas las áreas</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">🚗</div>
+                    <h3>Estacionamiento</h3>
+                    <p>Espacios cubiertos para cada departamento</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">🌊</div>
+                    <h3>Piscina Infinita</h3>
+                    <p>Vista panorámica al océano Pacífico</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">🛡️</div>
+                    <h3>Seguridad 24/7</h3>
+                    <p>Vigilancia y control de acceso continuo</p>
+                </div>
+            </div>
+
+            <div class="luxury-section">
+                <div class="luxury-image">
+                    <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800&h=600&fit=crop" alt="Piscina infinita con vista al mar">
+                </div>
+                <div class="luxury-content">
+                    <h3>Experiencia de Lujo</h3>
+                    <div class="luxury-features">
+                        <div class="luxury-feature">
+                            <div class="feature-icon">☕</div>
+                            <div>
+                                <h4>Cocinas Gourmet</h4>
+                                <p>Equipadas con electrodomésticos de acero inoxidable y encimeras de granito</p>
+                            </div>
+                        </div>
+                        <div class="luxury-feature">
+                            <div class="feature-icon">📍</div>
+                            <div>
+                                <h4>Ubicación Privilegiada</h4>
+                                <p>A 2 minutos caminando de la playa y cerca de restaurantes locales</p>
+                            </div>
+                        </div>
+                        <div class="luxury-feature">
+                            <div class="feature-icon">🗓️</div>
+                            <div>
+                                <h4>Servicio de Conserjería</h4>
+                                <p>Asistencia para tours, reservas de restaurantes y actividades</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservas" class="reservation">
+        <div class="container">
+            <div class="section-header">
+                <h2>Reserva tu Estadía</h2>
+                <p>Completa el formulario y te contactaremos para confirmar tu reserva</p>
+            </div>
+            
+            <div class="reservation-form-container">
+                <form class="reservation-form" id="reservationForm">
+                    <div class="form-header">
+                        <h3>Solicitud de Reserva</h3>
+                        <p>Completa la información para procesar tu reserva</p>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkIn">📅 Fecha de Entrada *</label>
+                            <input type="date" id="checkIn" name="checkIn" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkOut">📅 Fecha de Salida *</label>
+                            <input type="date" id="checkOut" name="checkOut" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">👥 Número de Huéspedes *</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Selecciona...</option>
+                                <option value="1">1 Huésped</option>
+                                <option value="2">2 Huéspedes</option>
+                                <option value="3">3 Huéspedes</option>
+                                <option value="4">4 Huéspedes</option>
+                                <option value="5">5 Huéspedes</option>
+                                <option value="6">6+ Huéspedes</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="apartmentType">Tipo de Departamento</label>
+                        <select id="apartmentType" name="apartmentType">
+                            <option value="">Selecciona el tipo de departamento...</option>
+                            <option value="studio">Estudio - Vista al Mar</option>
+                            <option value="1bed">1 Dormitorio - Vista al Jardín</option>
+                            <option value="1bed-ocean">1 Dormitorio - Vista al Mar</option>
+                            <option value="2bed">2 Dormitorios - Vista al Jardín</option>
+                            <option value="2bed-ocean">2 Dormitorios - Vista al Mar</option>
+                            <option value="penthouse">Penthouse - Vista Panorámica</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">👤 Nombre Completo *</label>
+                            <input type="text" id="name" name="name" placeholder="Tu nombre completo" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">📧 Correo Electrónico *</label>
+                            <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">📞 Teléfono</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+506 1234-5678">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensaje Adicional</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Cuéntanos sobre ocasiones especiales, solicitudes especiales o preguntas..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large btn-full">
+                        Enviar Solicitud de Reserva
+                    </button>
+                    
+                    <p class="form-note">
+                        * Campos obligatorios. Te contactaremos dentro de 24 horas para confirmar disponibilidad y precio.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location -->
+    <section class="location">
+        <div class="container">
+            <div class="location-content">
+                <div class="location-text">
+                    <h2>Ubicación Perfecta</h2>
+                    <p>Situados en el corazón de Manuel Antonio, con acceso directo a las mejores playas y atracciones de Costa Rica.</p>
+                    <div class="location-features">
+                        <div class="location-feature">
+                            <span class="bullet"></span>
+                            <span>5 min caminando a Playa Espadilla</span>
+                        </div>
+                        <div class="location-feature">
+                            <span class="bullet"></span>
+                            <span>10 min al Parque Nacional Manuel Antonio</span>
+                        </div>
+                        <div class="location-feature">
+                            <span class="bullet"></span>
+                            <span>15 min al centro de Quepos</span>
+                        </div>
+                        <div class="location-feature">
+                            <span class="bullet"></span>
+                            <span>20 min a la Marina Pez Vela</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <div class="map-placeholder">
+                        <div class="map-icon">📍</div>
+                        <p>Mapa interactivo de la ubicación</p>
+                        <small>(Se integrará con Google Maps)</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon"></div>
+                        <span class="logo-text">Vista Dorada</span>
+                    </div>
+                    <p>Departamentos de lujo en Manuel Antonio, Costa Rica</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <div class="footer-links">
+                        <p>+506 2777-0000</p>
+                        <p>info@vistadorada.cr</p>
+                        <p>Manuel Antonio, Puntarenas</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <div class="footer-links">
+                        <p>Política de Privacidad</p>
+                        <p>Términos y Condiciones</p>
+                        <p>Preguntas Frecuentes</p>
+                        <p>Blog</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="footer-links">
+                        <p>Facebook</p>
+                        <p>Instagram</p>
+                        <p>TripAdvisor</p>
+                        <p>Airbnb</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Vista Dorada. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
